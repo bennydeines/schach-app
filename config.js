@@ -1,7 +1,7 @@
 /* ===== Einstellungen für die Web-App =====
-   Hier die Adresse deiner Firebase Realtime Database eintragen (siehe Anleitung),
-   z. B. "https://schach-benny-default-rtdb.europe-west1.firebasedatabase.app"
-   Leer lassen = Online-Modus aus. Alles andere funktioniert trotzdem. */
+   Adresse deiner Firebase Realtime Database (siehe ANLEITUNG.md).
+   WICHTIG beim Update: Wenn du sie schon eingetragen hattest, diese Datei
+   NICHT überschreiben – oder die Adresse hier wieder eintragen! */
 window.SCHACH_CONFIG = {
   firebaseUrl: ""
 };
